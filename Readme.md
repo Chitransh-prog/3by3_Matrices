@@ -14,7 +14,7 @@ This project demonstrates manual implementations of matrix **Transpose**, **Mult
 ---
 
 ## Requirements
-- Python 3.x
+- Python 3.13.7
 - NumPy (for array handling)
 
 Install NumPy (if not already installed):
